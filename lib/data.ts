@@ -4,6 +4,7 @@ export const portfolioData = {
     title: "Backend Developer | Node.js & AWS Specialist",
     tagline:
       "Architecting scalable AI-driven automation and logistics systems.",
+    resumeUrl: "/resume.pdf",
     contact: {
       email: "nadeemrana7830@gmail.com",
       github: "https://github.com/your-username",
